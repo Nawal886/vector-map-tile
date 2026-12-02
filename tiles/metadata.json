@@ -1,0 +1,101 @@
+{
+  "name": "Kota Bandung Vector Tiles",
+  "format": "pbf",
+  "compression": "none (uncompressed MVT for GitHub Pages compatibility)",
+  "bounds": [
+    107.545,
+    -6.97,
+    107.735,
+    -6.84
+  ],
+  "center": [
+    107.6191,
+    -6.9175,
+    13
+  ],
+  "minzoom": 11,
+  "maxzoom": 14,
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "stats": {
+    "total_tiles": 83,
+    "non_empty_tiles": 82,
+    "by_zoom": {
+      "11": 2,
+      "12": 6,
+      "13": 15,
+      "14": 60
+    },
+    "sample_tiles": [
+      {
+        "z": 11,
+        "x": 1635,
+        "y": 1063,
+        "bytes": 36645,
+        "features": 803
+      },
+      {
+        "z": 11,
+        "x": 1636,
+        "y": 1063,
+        "bytes": 197327,
+        "features": 4727
+      },
+      {
+        "z": 12,
+        "x": 3271,
+        "y": 2126,
+        "bytes": 28428,
+        "features": 623
+      },
+      {
+        "z": 12,
+        "x": 3271,
+        "y": 2127,
+        "bytes": 16268,
+        "features": 347
+      },
+      {
+        "z": 12,
+        "x": 3272,
+        "y": 2126,
+        "bytes": 116224,
+        "features": 2812
+      },
+      {
+        "z": 12,
+        "x": 3272,
+        "y": 2127,
+        "bytes": 55010,
+        "features": 1519
+      },
+      {
+        "z": 12,
+        "x": 3273,
+        "y": 2126,
+        "bytes": 25881,
+        "features": 389
+      },
+      {
+        "z": 12,
+        "x": 3273,
+        "y": 2127,
+        "bytes": 36725,
+        "features": 925
+      },
+      {
+        "z": 13,
+        "x": 6543,
+        "y": 4252,
+        "bytes": 17221,
+        "features": 351
+      },
+      {
+        "z": 13,
+        "x": 6543,
+        "y": 4253,
+        "bytes": 18516,
+        "features": 427
+      }
+    ]
+  }
+}

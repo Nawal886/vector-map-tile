@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vector Map Tile (VMT) — Kota Bandung</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="badge">MVT (.pbf) • XYZ Tiles</div>
+        <h1>Vector Map Tile</h1>
+        <p class="subtitle">Kota Bandung, Jawa Barat, Indonesia</p>
+      </div>
+
+      <section class="panel">
+        <h2>Status Tile XYZ</h2>
+        <div class="xyz-grid">
+          <div class="xyz-box">
+            <span class="xyz-label">Z (Zoom)</span>
+            <span class="xyz-val" id="hud-z">13</span>
+          </div>
+          <div class="xyz-box">
+            <span class="xyz-label">X (Kolom)</span>
+            <span class="xyz-val" id="hud-x">-</span>
+          </div>
+          <div class="xyz-box">
+            <span class="xyz-label">Y (Baris)</span>
+            <span class="xyz-val" id="hud-y">-</span>
+          </div>
+        </div>
+        <div class="coord-row">
+          <span>Pusat Peta:</span>
+          <code id="hud-lonlat">107.6191, -6.9175</code>
+        </div>
+        <div class="tile-url-box">
+          <label for="hud-tile-url">URL Tile Aktif:</label>
+          <input type="text" id="hud-tile-url" readonly />
+          <div class="btn-row">
+            <button id="btn-copy-url" class="btn btn-secondary" type="button">Salin URL</button>
+            <button id="btn-copy-curl" class="btn btn-primary" type="button">Salin cURL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Tampilan &amp; Grid</h2>
+        <div class="control-row">
+          <span>Tema Style (Client-Side)</span>
+          <div class="segmented">
+            <button type="button" class="seg-btn active" data-theme="light">Terang</button>
+            <button type="button" class="seg-btn" data-theme="dark">Gelap</button>
+          </div>
+        </div>
+        <label class="toggle-row">
+          <input type="checkbox" id="toggle-grid" checked />
+          <span>Tampilkan Batas Grid Tile (XYZ)</span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <h2>Layer Vector Tile</h2>
+        <div class="layer-list">
+          <label class="toggle-row">
+            <input type="checkbox" class="layer-toggle" data-layer-group="landuse" checked />
+            <span><i class="swatch swatch-park"></i> Taman &amp; Ruang Hijau</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" class="layer-toggle" data-layer-group="water" checked />
+            <span><i class="swatch swatch-water"></i> Perairan &amp; Sungai</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" class="layer-toggle" data-layer-group="railway" checked />
+            <span><i class="swatch swatch-rail"></i> Rel Kereta Api</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" class="layer-toggle" data-layer-group="roads" checked />
+            <span><i class="swatch swatch-road"></i> Jaringan Jalan</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" class="layer-toggle" data-layer-group="places" checked />
+            <span><i class="swatch swatch-place"></i> Titik Lokasi &amp; Landmark</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Lokasi Populer Bandung</h2>
+        <div class="preset-grid">
+          <button type="button" class="preset-btn" data-lon="107.6098" data-lat="-6.9218" data-zoom="14">Alun-Alun</button>
+          <button type="button" class="preset-btn" data-lon="107.6186" data-lat="-6.9025" data-zoom="14">Gedung Sate</button>
+          <button type="button" class="preset-btn" data-lon="107.6024" data-lat="-6.9126" data-zoom="14">Stasiun Bandung</button>
+          <button type="button" class="preset-btn" data-lon="107.6107" data-lat="-6.8915" data-zoom="14">ITB / Dago</button>
+          <button type="button" class="preset-btn" data-lon="107.5740" data-lat="-6.8950" data-zoom="13">Pasteur</button>
+          <button type="button" class="preset-btn" data-lon="107.6191" data-lat="-6.9175" data-zoom="12">Seluruh Kota</button>
+        </div>
+      </section>
+
+      <footer class="sidebar-footer">
+        <p>Format: <strong>Mapbox Vector Tile (.pbf)</strong> murni (tanpa raster tile).</p>
+        <p>Sumber Data: <strong>&copy; OpenStreetMap contributors</strong> (ODbL).</p>
+      </footer>
+    </aside>
+
+    <main class="map-wrap">
+      <div id="map"></div>
+      <button id="btn-toggle-sidebar" class="mobile-toggle" type="button" aria-label="Toggle Panel">
+        ☰ Info XYZ
+      </button>
+      <div class="toast" id="toast"></div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

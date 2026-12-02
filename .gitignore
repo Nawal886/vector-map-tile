@@ -1,0 +1,6 @@
+# Cache data mentah Overpass (~8 MB) dapat diunduh ulang lewat scripts/generate_tiles.py
+scripts/bandung_osm_cache.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
